@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Fake Fullscreen",
+  "version": "1.3",
+  "description": "Intercepts the Fullscreen API so video fills the app window instead of the whole screen.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "world": "MAIN",
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

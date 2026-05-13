@@ -1,0 +1,17 @@
+{
+  "name": "brave-container",
+  "version": "1.0.0",
+  "description": "Frameless Electron container with fake fullscreen for video streaming",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "brave": "node launch-brave.js",
+    "ext": "node open-extensions.js"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-electron": "^2.0.0"
+  },
+  "devDependencies": {
+    "electron": "^42.0.0"
+  }
+}
