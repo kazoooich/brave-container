@@ -22,21 +22,42 @@ When you click fullscreen on a video inside a normal browser, it takes over your
 ## Requirements
 
 - Windows OS
-- [Node.js LTS](https://nodejs.org)
+- [Node.js LTS](https://nodejs.org) — v18 or higher recommended
 - Brave Browser installed at the default path:
   ```
   C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
   ```
 
+> **Note:** The `node_modules` folder is not included in this repo due to size. You must run `npm install` after cloning to download all dependencies locally. This will automatically install Electron and everything else listed in `package.json`.
+
 ---
 
 ## Installation
 
+### 1. Clone the repo
 ```cmd
 git clone https://github.com/yourname/brave-container.git
 cd brave-container
+```
+
+### 2. Install dependencies
+```cmd
 npm install
 ```
+
+This will download and install all required packages into a local `node_modules` folder including:
+
+| Package | Version | Purpose |
+|---------|---------|---------|
+| `electron` | latest | Creates the desktop window and Chromium engine |
+
+> The install may take a minute or two — Electron is a large download (~100MB) but only happens once.
+
+### 3. Verify the install worked
+```cmd
+npx electron --version
+```
+You should see a version number like `v28.x.x`. If you do, you are ready to go.
 
 ---
 
